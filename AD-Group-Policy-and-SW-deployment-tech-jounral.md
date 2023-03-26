@@ -1,1 +1,2 @@
-https://docs.google.com/document/d/1Xlmx5o5iv593k6Y5xFt2_HvA_-z67sSCzbqDiSBjrZo/edit
+
+[AD Group Policy & SW Deployment tech journal.pdf](https://github.com/antsap01/sys-265/files/11072484/AD.Group.Policy.SW.Deployment.tech.journal.pdf) 
