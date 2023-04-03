@@ -35,6 +35,7 @@ To check if this downloaded properly run the following command
 docker  - -version 
  
 docker-compose  - -version 
+
 The outputs of - - version commands should look like this 
 
 ![image](https://user-images.githubusercontent.com/113813026/229392421-51d89a94-98bd-46db-8464-b3279e793045.png)
