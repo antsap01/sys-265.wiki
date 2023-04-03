@@ -64,25 +64,30 @@ Create docker-compose.yml file:
 touch docker-compose.yml
 
 
+![image](https://user-images.githubusercontent.com/113813026/229392541-3adb5deb-57d2-4850-aa8e-ccc5d4669bd0.png)
 
 
 
 Once this file is created go inside the file and create the following configuration file
 
+![image](https://user-images.githubusercontent.com/113813026/229392554-fe96124a-6ffc-4cdc-9b8d-1c40a5201ef6.png)
 
 
 Once this is created save the following file and run docker-compose up -d to start run the docker-compose.yml file 
 
 To check this run docker ps to check inf your GHOST is running
 
+![image](https://user-images.githubusercontent.com/113813026/229392567-b6137df7-9d6e-4f66-baee-7b7234d4b9d8.png)
 
 
 Now you can go into the web interface by typing in [http://localhost:2368](http://docker01-anthony:2368/)/ghost 
 
+![image](https://user-images.githubusercontent.com/113813026/229392582-7382e749-0fce-4d5d-91f6-925aebefe4d9.png)
 
 
 You should be sent to a setup page
 
+![image](https://user-images.githubusercontent.com/113813026/229392600-be0d8dc9-4db5-4b3e-8ae8-f296d8854734.png)
 
 
 Once logged in you should see something like this
@@ -92,6 +97,7 @@ We can add a new post by going to post and clicking the + button. This will brin
 Once a post is created it should be show here
 
 
+![image](https://user-images.githubusercontent.com/113813026/229392615-3028c869-ae30-4fc8-8ffa-7ac81c983484.png)
 
 
 
